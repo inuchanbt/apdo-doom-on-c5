@@ -1,5 +1,7 @@
 # APDO DOOM on WITRN C5
 
+> Part of the [APDO DOOM series](https://pd240lab.com/apdo-doom/) — DOOM on USB testers, by [PD240 Lab](https://pd240lab.com).
+
 [日本語](README.ja.md) · [Install](docs/INSTALL.md) · [Build](docs/BUILD.md) · [Validation](docs/VALIDATION.md)
 
 A native DOOM-engine port for the **WITRN C5 USB power tester**, running the
